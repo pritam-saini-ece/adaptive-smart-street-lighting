@@ -6,7 +6,7 @@ Built with Rupendar Singh.
 
 ## Features
 - Three-state machine: `DAY`, `NIGHT_DIM`, `NIGHT_FULL`
-- Hysteresis thresholds (300 / 400 ADC counts) and 8-sample averaging to prevent flicker at dusk and dawn
+- Hysteresis thresholds (350 / 400 ADC counts) and 8-sample averaging to prevent flicker at dusk and dawn
 - Non-blocking firmware using `millis()` timing
 - 60 s PIR warm-up lockout and smooth PWM fades
 - MOSFET gate drive with a pull-down resistor so the LEDs stay off during reset
